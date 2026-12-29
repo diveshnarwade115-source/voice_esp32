@@ -1,5 +1,6 @@
 # voice_esp32
 
+<<<<<<< HEAD
 # Voice ESP32 — Standalone Offline Voice Control
 
 Standalone, computer-free voice-controlled 8-channel relay system built on an **ESP32-S3 (N16R8)** with an **INMP441** I2S microphone and I2S audio output. It uses Espressif's `ESP_SR` speech recognition engine with the wake word **"Hi ESP"** and optional pre-recorded voice clips (`clips.h`).
@@ -54,3 +55,7 @@ Standalone, computer-free voice-controlled 8-channel relay system built on an **
 - **`MIC_GAIN`**: Default `4`; raise (e.g., to `16`) if `Mic level` in Serial Monitor stays low.
 - **`VOLUME_SHIFT`**: Default `2`; lower toward `0` for louder speaker playback.
 - **`ACTIVE_LOW`**: Default `true`; set to `false` if your relay board switches on `HIGH`.
+=======
+this is my esp project
+-Divesh
+>>>>>>> ffc53c0ec86ce6bb3266e41b3c4f75f56c3de4ac
