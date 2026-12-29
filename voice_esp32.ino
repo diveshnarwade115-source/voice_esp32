@@ -9,6 +9,7 @@
 #define HAVE_CLIPS 1
 #endif
 
+
 const int RELAY_PIN[8] = {8, 9, 10, 11, 12, 13, 14, 17};   // IN1..IN8
 const char *LABEL[8] = {"Light 1", "Light 2", "Fan 1", "Fan 2",
                         "Tube light", "Socket 1", "Socket 2", "Spare output"};
